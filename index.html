@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VYORA — Creativity with Character. Independent graphic design and visual identity studio.">
+  <meta name="theme-color" content="#f7f4ed">
+  <title>VYORA — Creativity with Character</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement" id="announcement"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VYORA home">
+      <img id="headerLogo" src="./vyora-logo.webp" alt="VYORA logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="navigation" id="navigation">
+      <a href="#services">Services</a><a href="#work">Selected work</a><a href="#about">About</a><a href="#process">Process</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle"></h1>
+        <p class="hero-description" id="heroDescription"></p>
+        <div class="hero-actions"><a class="button button-dark" href="#work">Explore our work <span>↗</span></a><a class="text-link" href="#contact">Start a project <span>↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract colourful VYORA artwork">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-shape shape-one"></div><div class="art-shape shape-two"></div><div class="art-shape shape-three"></div>
+        <div class="art-sticker"><span id="heroStamp"></span><b>✳</b></div>
+        <div class="art-caption">IDEAS MADE VISIBLE · EST. 2026</div>
+      </div>
+      <div class="hero-bottom"><span>INDEPENDENT CREATIVE STUDIO</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">01 / THE STUDIO</p>
+      <div class="intro-content"><h2 id="introTitle"></h2><p id="introText"></p></div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading"><div><p class="eyebrow">02 / WHAT WE DO</p><h2>Good ideas.<br><em>Great design.</em></h2></div><p class="section-note" id="servicesNote"></p></div>
+      <div class="service-list" id="serviceList"></div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Made with<br><em>intention.</em></h2></div><p class="section-note" id="workNote"></p></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-art"><div class="about-circle">VY<br>✳<br>RA</div><span>CREATIVITY WITH CHARACTER</span></div>
+      <div class="about-copy"><p class="eyebrow">04 / A LITTLE ABOUT US</p><h2 id="aboutTitle"></h2><p id="aboutText"></p><div class="about-signature" id="aboutSignature"></div></div>
+    </section>
+
+    <section class="process section-wrap" id="process">
+      <div class="section-heading"><div><p class="eyebrow">05 / HOW WE WORK</p><h2>From thought<br><em>to form.</em></h2></div><p class="section-note">A thoughtful process. Clear communication. Design made to work.</p></div>
+      <div class="process-grid" id="processGrid"></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <p class="eyebrow">06 / HAVE A PROJECT IN MIND?</p>
+      <h2 id="contactTitle"></h2>
+      <p id="contactText"></p>
+      <a class="contact-email" id="contactEmail" href="#">hello@vyora.design ↗</a>
+      <div class="contact-bottom"><span id="contactLocation"></span><div id="socialLinks"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#home" class="footer-brand"><img id="footerLogo" src="./vyora-logo.webp" alt="VYORA logo"></a>
+    <p id="footerTagline"></p><span>© <span id="year"></span> VYORA. ALL RIGHTS RESERVED.</span>
+  </footer>
+</body>
+</html>
